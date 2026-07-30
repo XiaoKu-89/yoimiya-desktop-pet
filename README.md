@@ -4,7 +4,6 @@
 
 > 一只会眨眼、会跳舞、会害羞的宵宫，安静地趴在你的桌面上 💫
 > 📦完整资源包前往右侧【Releases】下载 v1.0
-> 宵宫，原神，璀夜华宴，桌面宠物，桌宠，桌面挂件
 
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Platform](https://img.shields.io/badge/Platform-Windows_10_|_11-blue.svg)](#)
