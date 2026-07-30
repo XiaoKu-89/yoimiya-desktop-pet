@@ -1,4 +1,4 @@
-<img width="2048" height="2048" alt="ref10" src="https://github.com/user-attachments/assets/ee1f1203-872e-4617-97c2-97284dbf2812" />
+<img width="720" height="720" alt="ref10" src="https://github.com/user-attachments/assets/ee1f1203-872e-4617-97c2-97284dbf2812" />
 [README.md](https://github.com/user-attachments/files/30534989/README.md)
 # 🎆 宵宫 · 璀夜华宴 — Q版桌面宠物
 
