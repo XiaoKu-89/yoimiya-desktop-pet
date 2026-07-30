@@ -1,8 +1,10 @@
 <img width="128" height="128" alt="ref10" src="https://github.com/user-attachments/assets/ee1f1203-872e-4617-97c2-97284dbf2812" />
 [README.md](https://github.com/user-attachments/files/30534989/README.md)
-# 🎆 宵宫 · 璀夜华宴 — Q版桌面宠物
+# 🎆 原神 · 宵宫 · 璀夜华宴 — Q版桌面宠物
 
 > 一只会眨眼、会跳舞、会害羞的宵宫，安静地趴在你的桌面上 💫
+> 📦完整资源包前往右侧【Releases】下载 v1.0
+> 宵宫，原神，璀夜华宴，桌面宠物，桌宠，桌面挂件
 
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Platform](https://img.shields.io/badge/Platform-Windows_10_|_11-blue.svg)](#)
