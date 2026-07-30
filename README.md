@@ -31,7 +31,7 @@
 
 ## 🎬 演示
 
-*（截图待补充 — 欢迎提交截图 PR！）*
+*<img width="426" height="240" alt="动图演示" src="https://github.com/user-attachments/assets/b74982e2-ec4a-414d-97f2-be5acbad4ab0" />*
 
 ---
 
