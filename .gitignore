@@ -1,0 +1,27 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# 临时文件
+*.tmp
+*.temp
+~$*
+
+# .NET 编译产物（如有源码）
+bin/
+obj/
+out/
+*.user
+*.suo
+.vs/
+
+# 本地发布产物、原始参考素材与临时上传目录不提交到 Git；
+# 源码、烘焙素材和 README 才进入仓库，成品 zip 放 GitHub Releases / 网盘。
+YSXiaoGong/dist/
+XG/
+_发布就绪*/
+*.zip
